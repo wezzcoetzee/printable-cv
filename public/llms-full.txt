@@ -1,6 +1,6 @@
 # Wesley Coetzee — Full CV
 
-> Wesley Coetzee is a Software Engineer with over 10 years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, event-driven systems, and technical leadership. Current role: Senior Software Engineer at Idexx (ezyVet/Vello).
+> Wesley Coetzee is a Software Engineer with over 10 years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, event-driven systems, and technical leadership. Current role: Tech Lead at IDEXX (ezyVet/Vello).
 
 This file contains the complete content of Wesley Coetzee's CV website (https://www.wezzcoetzee.com), formatted for LLM consumption.
 
@@ -8,9 +8,11 @@ This file contains the complete content of Wesley Coetzee's CV website (https://
 
 ## Profile
 
-As a Software Engineer with over 10 years of experience, Wesley specialises in crafting mission-critical systems using a diverse array of technologies. This broad expertise allows him to make informed decisions in software design and development.
+I helped design Eneco's Virtual Power Plant, which steered assets representing more than 50% of Dutch electricity demand. I led the team, designed the solution that cut battery onboarding from six months to two weeks, and spoke about the architecture at GOTO Amsterdam.
 
-His core strength lies in tackling complex challenges — be it debugging intricate system issues, implementing sophisticated requirements, or optimising performance bottlenecks. He excels at designing scalable and reliable systems that meet the highest standards of quality. Additionally, he brings proven leadership skills, guiding teams, engaging stakeholders, and mentoring junior developers.
+Today I lead four engineers at IDEXX building the platform vet clinics use to reach pet owners by email and SMS. I'm also part of the team building our software factory, where I help set the standards for how agents get work and how they show what they've verified.
+
+Twelve years across energy, online gaming and veterinary software, in South Africa, the Netherlands and New Zealand.
 
 ---
 
@@ -28,16 +30,40 @@ His core strength lies in tackling complex challenges — be it debugging intric
 
 ## Work Experience
 
-### Idexx
+### IDEXX
 **Website:** https://www.idexx.com
 **Location:** Auckland, New Zealand
 
 ezyVet is a cloud-based veterinary practice management software, and Vello is its integrated client engagement platform, developed by IDEXX to help vet clinics communicate with pet owners.
 
-#### Senior Software Engineer (Dec 2025 – Current)
-**Technologies:** AWS, DynamoDB, GitHub, Go, Kafka, NestJs, PostgreSQL, React, SendGrid, SQS, TypeScript
+#### Tech Lead (Apr 2026 – Current)
+**Technologies:** TypeScript, Go, NestJS, AWS, Kafka, DynamoDB, PostgreSQL, MCP
 
-- Technical Lead for Mass Communications System, enabling the sending of notifications to clients via SMS and email.
+- Lead four engineers building Vello's email and SMS campaign tools for vet clinics.
+- Help set the standards for the Intent Spec Plan, which our software factory team uses to give agents work.
+- Work with the team to define how agents show which requirements they verified and where gaps remain.
+- Build and distribute AI plugins and skills used by teams across IDEXX.
+
+#### Senior Software Engineer (Dec 2025 – Apr 2026)
+
+- Provided technical direction for Vello's marketing platform before moving into the Tech Lead role.
+- Built MCP servers that let internal teams query how the system is being used.
+- Led improvements to monitoring and observability with Datadog.
+
+---
+
+### Web Next
+**Website:** https://www.linkedin.com/company/webdotnext/
+**Location:** Worldwide
+
+My own company. I've built web apps, loyalty platforms and trading tools for clients in South Africa and worldwide, and I'm now building a SaaS product under it.
+
+#### Software Consultant & Founder (Mar 2020 – Current)
+**Technologies:** TypeScript, Go, NestJS, React, PostgreSQL, Redis, Azure, Solidity
+
+- Building a SaaS product, not yet launched.
+- Built four progressive web apps for RCL Foods in South Africa: two loyalty platforms, a people management app and a rewards platform integrated with a third-party insurance provider.
+- Built trading tools, including a risk management app, a data-driven DCA bot and a copy trading bot.
 
 ---
 
@@ -47,40 +73,43 @@ ezyVet is a cloud-based veterinary practice management software, and Vello is it
 
 Eneco is a major, international energy company, primarily operating in the Netherlands, Belgium, Germany, and the UK, focused on helping consumers and businesses transition to sustainable energy.
 
-#### Principal Engineer (Jun 2025 – Dec 2025)
-**Technologies:** Azure, C#, Cosmos, Docker, Distributed Systems, Event Driven Architecture, EventHubs, Kafka, Microservices, Mongo, Polly, RabbitMQ, REST, ServiceBus, SQL
+#### Principal Software Engineer (Jun 2025 – Dec 2025)
+**Technologies:** C#, Azure, Kafka, Event Hubs, Service Bus, Cosmos DB, RabbitMQ, Event-driven architecture
 
 - Led a cross-functional team of 4 developers and 2 automation engineers.
-- Designed migration strategy to move to a new hosting provider.
-- Implemented standards across teams to reduce technical debt and improve the quality of the codebase.
-- Designed multi-region setup for the VPP, enabling a more resilient system.
-- Helped with investigating bottlenecks and implementing complex features across teams.
-- Led investigation and designed solution to bring battery onboarding from 6 months to 2 weeks.
+- Led the investigation and designed the solution that cut battery onboarding from 6 months to 2 weeks.
+- Designed the multi-region setup for the VPP, enabling a more resilient system.
+- Designed the migration strategy to move to a new hosting provider.
+- Implemented standards across teams to reduce technical debt, including shared standards for Claude Code and GitHub Copilot.
 
-#### Technical Lead (Sep 2024 – Jun 2025)
-**Technologies:** Azure, C#, Cosmos, Docker, Distributed Systems, Event Driven Architecture, EventHubs, Kafka, Microservices, Mongo, Polly, RabbitMQ, REST, ServiceBus, SQL
+#### Senior Software Engineer (Tech Lead) (Aug 2024 – Jun 2025)
 
-- Technical Lead for the Virtual Power Plant, a replacement for the old asset steering system.
-- Led a team of 4 developers and 2 automation engineers.
-- Led an initiative to work out the integration between VPP and the replacement SCADA system.
-- Architected Layer 3, 3.5, and 4 of the Purdue model for the VPP.
+- Led technical work on the Virtual Power Plant, a replacement for the old asset steering system.
+- Architected Layer 3, 3.5, and 4 of the Purdue model for the VPP, and led the integration design for the replacement SCADA system.
 - Led an initiative to improve chain monitoring and reduce critical incidents.
-- Identified performance bottlenecks and technical improvements.
 - Coached and mentored developers and automation engineers.
+
+#### Technical Lead, via Capgemini (Jan 2024 – Aug 2024)
+
+- Built a high-throughput system that combined live telemetry and schedules to calculate how energy assets should respond to grid demand.
+- Fed those calculations into the system that dispatched setpoints to the assets.
+- Spoke at GOTO Amsterdam about the VPP.
+
+#### Senior Software Engineer, via Capgemini (Mar 2022 – Jan 2024)
+
+- Helped build the platform for onboarding energy assets, and integrated the schedules used to steer them.
+- Joined the VPP core team to develop the calculations behind real-time asset control.
 
 ---
 
-### Capgemini (contracted to Eneco)
+### Capgemini
 **Website:** https://www.capgemini.com
-**Location:** Rotterdam, The Netherlands
+**Location:** Utrecht, The Netherlands
 
-Capgemini is a global consulting and technology services company, providing a wide range of services to businesses and organisations around the world.
+Global technology consultancy. I was placed with Eneco for the whole of my time there; that work is listed above.
 
-#### Managing Consultant (Mar 2022 – Sep 2024)
-**Technologies:** Azure, C#, Cosmos, Distributed Systems, Docker, Event Driven Architecture, EventHubs, Kafka, Microservices, Mongo, Polly, RabbitMQ, REST, ServiceBus, SQL
+#### Managing Consultant (Mar 2022 – Aug 2024)
 
-- Technical Lead on the Virtual Power Plant for Eneco.
-- Spoke at GoTo Amsterdam about the VPP.
 - Improved the interview process for Capgemini and led an initiative to help with the recruitment of South African developers.
 
 ---
@@ -140,7 +169,7 @@ CompRSA is a software development company that provides software development ser
 
 ## Education
 
-### Nelson Mandela Metropolitan University (NMMU)
+### Nelson Mandela University
 **Degree:** NDip Information Technologies (Software Engineering)
 **Duration:** Jan 2010 – Dec 2013
 

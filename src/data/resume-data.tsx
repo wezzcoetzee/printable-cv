@@ -5,7 +5,7 @@ export const RESUME_DATA = {
   initials: "WC",
   location: "Auckland, New Zealand, NZST",
   locationLink: "https://www.google.com/maps/place/Auckland",
-  about: "Tech Lead at IDEXX",
+  about: "Tech Lead at IDEXX. Previously Principal Software Engineer at Eneco.",
   avatarUrl: "https://avatars.githubusercontent.com/u/15249642?v=4",
   personalWebsiteUrl: "https://www.wezzcoetzee.com",
   contact: {
@@ -30,12 +30,13 @@ export const RESUME_DATA = {
     ],
   },
   profile: [
-    "I was the technical lead on Eneco's Virtual Power Plant, designed the solution that cut battery onboarding from six months to two weeks, and spoke about the platform at GOTO Amsterdam. Today I lead IDEXX's mass communications platform, which sends SMS and email to vet clinics' clients.",
-    "Twelve years across energy, online gaming and veterinary software, in South Africa, the Netherlands and New Zealand. I lead small teams, set standards they actually keep, and still write a lot of the code.",
+    "I helped design Eneco's Virtual Power Plant, which steered assets representing more than 50% of Dutch electricity demand. I led the team, designed the solution that cut battery onboarding from six months to two weeks, and spoke about the architecture at GOTO Amsterdam.",
+    "Today I lead four engineers at IDEXX building the platform vet clinics use to reach pet owners by email and SMS. I'm also part of the team building our software factory, where I help set the standards for how agents get work and how they show what they've verified.",
+    "Twelve years across energy, online gaming and veterinary software, in South Africa, the Netherlands and New Zealand.",
   ],
   education: [
     {
-      school: "Nelson Mandela Metropolitan University (NMMU)",
+      school: "Nelson Mandela University",
       degree:
         "NDip Information Technologies (Software Engineering)",
       start: "Jan 2010",
@@ -52,14 +53,24 @@ export const RESUME_DATA = {
         {
           title: "Tech Lead",
           technologies: ["TypeScript", "Go", "NestJS", "AWS", "Kafka", "DynamoDB", "PostgreSQL", "MCP"],
-          start: "Dec 2025",
+          start: "Apr 2026",
           end: "Current",
           description: [
-            "Technical Lead for Mass Communications System, enabling the sending of notifications to clients via SMS and email.",
-            "Introduced engineering standards and improved developer experience using Claude Code and Cursor.",
-            "Built and shipped plugins and skills used across IDEXX.",
+            "Lead four engineers building Vello's email and SMS campaign tools for vet clinics.",
+            "Help set the standards for the Intent Spec Plan, which our software factory team uses to give agents work.",
+            "Work with the team to define how agents show which requirements they verified and where gaps remain.",
+            "Build and distribute AI plugins and skills used by teams across IDEXX."
+          ]
+        },
+        {
+          title: "Senior Software Engineer",
+          technologies: [],
+          start: "Dec 2025",
+          end: "Apr 2026",
+          description: [
+            "Provided technical direction for Vello's marketing platform before moving into the Tech Lead role.",
             "Built MCP servers that let internal teams query how the system is being used.",
-            "Led initiatives to improve monitoring and observability through DataDog."
+            "Led improvements to monitoring and observability with Datadog."
           ]
         }
       ]
@@ -68,7 +79,7 @@ export const RESUME_DATA = {
       company: "Web Next",
       link: "https://www.linkedin.com/company/webdotnext/",
       badges: ["Worldwide"],
-      about: "My consultancy, building web apps, loyalty platforms and trading tools for clients in South Africa and worldwide.",
+      about: "My own company. I've built web apps, loyalty platforms and trading tools for clients in South Africa and worldwide, and I'm now building a SaaS product under it.",
       positions: [
         {
           title: "Software Consultant & Founder",
@@ -76,12 +87,9 @@ export const RESUME_DATA = {
           start: "Mar 2020",
           end: "Current",
           description: [
-            "Built a rewards platform as a Progressive Web App for RCL Foods (South Africa), which included an integration with a 3rd party insurance provider.",
-            "Built two separate loyalty platforms as a PWA for RCL Foods (South Africa).",
-            "Built a people management PWA for RCL Foods (South Africa).",
-            "Built a risk management application to educate users on how to safely trade and manage their risk (Global).",
-            "Built a trading bot that uses data to decide when to dollar-cost average into the market (Global).",
-            "Built a SaaS trading bot that copies the trades of selected traders, completely hands-free (Global).",
+            "Building a SaaS product, not yet launched.",
+            "Built four progressive web apps for RCL Foods in South Africa: two loyalty platforms, a people management app and a rewards platform integrated with a third-party insurance provider.",
+            "Built trading tools, including a risk management app, a data-driven DCA bot and a copy trading bot."
           ]
         }
       ]
@@ -93,52 +101,66 @@ export const RESUME_DATA = {
       about: "Eneco is a major, international energy company, primarily operating in the Netherlands, Belgium, Germany, and the UK, focused on helping consumers and businesses transition to sustainable energy.",
       positions: [
         {
-          title: "Principal Engineer",
+          title: "Principal Software Engineer",
           technologies: ["C#", "Azure", "Kafka", "Event Hubs", "Service Bus", "Cosmos DB", "RabbitMQ", "Event-driven architecture"],
           start: "Jun 2025",
           end: "Dec 2025",
           description: [
             "Led a cross-functional team of 4 developers and 2 automation engineers.",
-            "Designed migration strategy to move to a new hosting provider.",
-            "Implemented standards across teams to reduce technical debt and improve the quality of the codebase.",
-            "Designed multi-region setup for the VPP, enabling a more resilient system.",
-            "Helped investigate bottlenecks and implement complex features across teams.",
-            "Led investigation and designed solution to bring battery onboarding from 6 months to 2 weeks.",
-            "Helped introduce AI standards and improve developer experience across Eneco, using Claude Code and GitHub Copilot."
+            "Led the investigation and designed the solution that cut battery onboarding from 6 months to 2 weeks.",
+            "Designed the multi-region setup for the VPP, enabling a more resilient system.",
+            "Designed the migration strategy to move to a new hosting provider.",
+            "Implemented standards across teams to reduce technical debt, including shared standards for Claude Code and GitHub Copilot."
           ]
         },
         {
-          title: "Technical Lead",
-          technologies: ["C#", "Azure", "Kafka", "Event Hubs", "Service Bus", "Cosmos DB", "RabbitMQ", "Event-driven architecture"],
-          start: "Sep 2024",
+          title: "Senior Software Engineer (Tech Lead)",
+          technologies: [],
+          start: "Aug 2024",
           end: "Jun 2025",
           description: [
-            "Technical Lead for the Virtual Power Plant, a replacement for the old asset steering system.",
-            "Led a team of 4 developers and 2 automation engineers.",
-            "Led an initiative to work out the integration between VPP and the replacement SCADA system.",
-            "Architected Layer 3, 3.5, and 4 of the Purdue model for the VPP.",
+            "Led technical work on the Virtual Power Plant, a replacement for the old asset steering system.",
+            "Architected Layer 3, 3.5, and 4 of the Purdue model for the VPP, and led the integration design for the replacement SCADA system.",
             "Led an initiative to improve chain monitoring and reduce critical incidents.",
-            "Identified performance bottlenecks and technical improvements.",
             "Coached and mentored developers and automation engineers."
+          ]
+        },
+        {
+          title: "Technical Lead, via Capgemini",
+          technologies: [],
+          start: "Jan 2024",
+          end: "Aug 2024",
+          description: [
+            "Built a high-throughput system that combined live telemetry and schedules to calculate how energy assets should respond to grid demand.",
+            "Fed those calculations into the system that dispatched setpoints to the assets.",
+            "Spoke at GOTO Amsterdam about the VPP."
+          ]
+        },
+        {
+          title: "Senior Software Engineer, via Capgemini",
+          technologies: [],
+          start: "Mar 2022",
+          end: "Jan 2024",
+          description: [
+            "Helped build the platform for onboarding energy assets, and integrated the schedules used to steer them.",
+            "Joined the VPP core team to develop the calculations behind real-time asset control."
           ]
         }
       ]
     },
     {
-      company: "Capgemini contracted to Eneco",
+      company: "Capgemini",
       link: "https://www.capgemini.com",
-      about: "Global technology consultancy. I was placed with Eneco to lead the Virtual Power Plant.",
-      badges: ["Rotterdam, The Netherlands", "Contracted to Eneco"],
+      about: "Global technology consultancy. I was placed with Eneco for the whole of my time there; that work is listed above.",
+      badges: ["Utrecht, The Netherlands"],
       positions: [
         {
           title: "Managing Consultant",
           technologies: [],
           start: "Mar 2022",
-          end: "Sep 2024",
+          end: "Aug 2024",
           description: [
-            "Technical Lead on the Virtual Power Plant for Eneco (see Eneco above).",
-            "Spoke at GoTo Amsterdam about the VPP.",
-            "Improved the interview process for Capgemini and led an initiative to help with the recruitment of South African developers.",
+            "Improved the interview process for Capgemini and led an initiative to help with the recruitment of South African developers."
           ]
         }
       ]
