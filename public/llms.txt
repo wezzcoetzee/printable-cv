@@ -14,7 +14,7 @@
 
 - [Profile](#profile): Summary of Wesley's engineering background and leadership experience
 - [Work Experience](#work-experience): Full employment history from 2014 to present
-- [Education](#education): Tertiary education at NMMU (2010–2013)
+- [Education](#education): Tertiary education at Nelson Mandela University (2010–2013)
 - [Achievements](#achievements): Awards and conference speaking engagements
 - [Interests](#interests): Personal and professional interests
 - [Projects](#projects): Side projects and open-source work

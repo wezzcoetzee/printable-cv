@@ -3,7 +3,7 @@ import { RESUME_DATA } from "@/data/resume-data";
 
 export const dynamic = "force-static";
 
-export const alt = "Wesley Coetzee - Principal Engineer & Tech Lead";
+export const alt = "Wesley Coetzee - Principal Software Engineer & Tech Lead";
 export const size = {
   width: 1200,
   height: 630,

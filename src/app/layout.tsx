@@ -8,10 +8,10 @@ import Script from "next/script";
 export const metadata: Metadata = {
   metadataBase: new URL("https://cv.wezzcoetzee.com"),
   title: {
-    default: "Wesley Coetzee | Tech Lead | Principal Engineer",
+    default: "Wesley Coetzee | Tech Lead | Principal Software Engineer",
     template: "%s | Wesley Coetzee"
   },
-  description: "Tech Lead at IDEXX and former Principal Engineer at Eneco, with twelve years building distributed, event-driven systems in Azure and AWS. Led Eneco's Virtual Power Plant and cut battery onboarding from six months to two weeks.",
+  description: "Tech Lead at IDEXX and former Principal Software Engineer at Eneco, with twelve years building distributed, event-driven systems in Azure and AWS. Led Eneco's Virtual Power Plant and cut battery onboarding from six months to two weeks.",
   keywords: ["Wesley Coetzee", "Software Engineer", "Engineering Manager", "Principal Engineer", "Technical Lead", "Azure", "AWS", "C#", "TypeScript", "Go", "Kafka", "Software Development", "Auckland", "New Zealand"],
   authors: [{ name: "Wesley Coetzee" }],
   creator: "Wesley Coetzee",
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_NZ",
     url: "https://cv.wezzcoetzee.com",
-    title: "Wesley Coetzee | Tech Lead | Principal Engineer",
-    description: "Tech Lead at IDEXX and former Principal Engineer at Eneco, with twelve years building distributed, event-driven systems in Azure and AWS. Led Eneco's Virtual Power Plant and cut battery onboarding from six months to two weeks.",
+    title: "Wesley Coetzee | Tech Lead | Principal Software Engineer",
+    description: "Tech Lead at IDEXX and former Principal Software Engineer at Eneco, with twelve years building distributed, event-driven systems in Azure and AWS. Led Eneco's Virtual Power Plant and cut battery onboarding from six months to two weeks.",
     siteName: "Wesley Coetzee - Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wesley Coetzee | Tech Lead | Principal Engineer",
-    description: "Tech Lead at IDEXX and former Principal Engineer at Eneco, building distributed systems for twelve years.",
+    title: "Wesley Coetzee | Tech Lead | Principal Software Engineer",
+    description: "Tech Lead at IDEXX and former Principal Software Engineer at Eneco, building distributed systems for twelve years.",
     creator: "@wezzcoetzee",
   },
   robots: {
