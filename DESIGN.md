@@ -165,7 +165,7 @@ Refined and restrained: components are typographic first and only take a box whe
 
 ### Cards / Containers
 - **Company entry:** not a visible box. No border, no padding; just a heading, an optional mono blurb, and positions. Multi-role companies get a 2px Hairline timeline rule on the left, indented 16px, with 32px text inset (Slate Note in print for grayscale contrast). Phones drop the rule and split roles with a Hairline instead.
-- **Tile (achievements, projects):** 8px radius, Sheet background, 1px Mist border, 12px padding, laid out in a 1/2/3-column grid (3 in print).
+- **Tile (achievements, projects):** 8px radius, Sheet background, 1px Mist border, 12px padding, laid out in a 1/2/3-column grid (2 from `md`, 3 from `lg` and in print).
 - **Education:** heading row with right-aligned tabular dates, then the degree in mono.
 
 ### Navigation
