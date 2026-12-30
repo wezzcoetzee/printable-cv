@@ -5,7 +5,7 @@ Simple web app that renders minimalist CV with print-friendly layout.
 ## Features
 
 - Setup only takes a few minutes [single config file](./src/data/resume-data.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/ui, TailwindCss
+- Built using Next.js 16, React, Typescript, Shadcn/ui, TailwindCss
 - Auto generated Layout
 - Responsive for different devices
 - Static export deployed to Cloudflare Pages
@@ -26,25 +26,11 @@ Simple web app that renders minimalist CV with print-friendly layout.
 
 3. Open the [Config file](./src/data/resume-data.tsx) and make changes
 
-## Run with Docker
+## Docker
 
-Build the container
-
-```bash
-docker compose build
-```
-
-Run the container
-
-```bash
-docker compose up -d
-```
-
-Stop the Container
-
-```bash
-docker compose down 
-```
+`Dockerfile` and `docker-compose.yaml` do not work as they stand: they use Node 18, below the
+20.9 that Next.js 16 requires, and start the app with `next start`, which cannot serve a static
+export.
 
 ## References
 
