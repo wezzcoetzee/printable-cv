@@ -1,6 +1,6 @@
 # Wesley Coetzee — CV
 
-> Wesley Coetzee is a Software Engineer with over 10 years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, and technical leadership. This is his online CV/resume, available at wezzcoetzee.com.
+> Wesley Coetzee is a Software Engineer with twelve years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, and technical leadership. This is his online CV/resume, available at cv.wezzcoetzee.com.
 
 ## Contact
 
@@ -21,7 +21,7 @@
 
 ## Full Content
 
-- [Full CV content](https://www.wezzcoetzee.com/llms-full.txt): Complete machine-readable version of this CV
+- [Full CV content](https://cv.wezzcoetzee.com/llms-full.txt): Complete machine-readable version of this CV
 
 ## Optional
 

@@ -19,7 +19,7 @@ flowchart LR
 
 - **Content** ([src/data/resume-data.tsx](src/data/resume-data.tsx)): the CV itself, as one `RESUME_DATA` object.
 - **App** ([src/app/](src/app/), [src/components/](src/components/)): lays out the page, and generates the social images, sitemap, robots file and JSON-LD from the same build.
-- **Public files** ([public/](public/)): icons, web manifest, `llms.txt`, `llms-full.txt` and the IndexNow key.
+- **Public files** ([public/](public/)): icons, web manifest, `llms.txt`, `llms-full.txt`, the IndexNow key and the `_headers` file.
 - **Deploy** ([.github/workflows/cloudflare-pages.yml](.github/workflows/cloudflare-pages.yml)): builds and uploads `out/`.
 
 ## Main flow: from edit to live
@@ -59,7 +59,7 @@ the page is purely presentational.
   - the metadata in [src/app/layout.tsx](src/app/layout.tsx)
   - the `alt` text in the two social image files and the address in the JSON-LD in [src/app/page.tsx](src/app/page.tsx)
 - The canonical host is `cv.wezzcoetzee.com`, set separately in `layout.tsx`, `page.tsx`, `sitemap.ts` and `robots.ts`. `personalWebsiteUrl` is the main site, a different host. Pointing canonical signals at the main site makes search engines treat the CV as a duplicate and leave it unindexed ([#17](https://github.com/wezzcoetzee/printable-cv/pull/17)).
-- [public/staticwebapp.config.json](public/staticwebapp.config.json) is Azure Static Web Apps config. Cloudflare Pages does not read it, so **the security headers in it are not applied**.
+- [public/_headers](public/_headers) sets the security headers. Its Content-Security-Policy blocks any origin it does not list, so a new third-party script or request needs adding there. `bun run dev` does not apply it; check on a PR preview.
 
 **Print**
 

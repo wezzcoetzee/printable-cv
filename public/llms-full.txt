@@ -1,8 +1,8 @@
 # Wesley Coetzee — Full CV
 
-> Wesley Coetzee is a Software Engineer with over 10 years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, event-driven systems, and technical leadership. Current role: Tech Lead at IDEXX (ezyVet/Vello).
+> Wesley Coetzee is a Software Engineer with twelve years of experience, based in Auckland, New Zealand. He specialises in mission-critical systems, distributed architecture, event-driven systems, and technical leadership. Current role: Tech Lead at IDEXX (ezyVet/Vello).
 
-This file contains the complete content of Wesley Coetzee's CV website (https://www.wezzcoetzee.com), formatted for LLM consumption.
+This file contains the complete content of Wesley Coetzee's CV website (https://cv.wezzcoetzee.com), formatted for LLM consumption.
 
 ---
 
