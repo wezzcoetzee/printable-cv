@@ -70,6 +70,7 @@ Strategic design context lives in **`PRODUCT.md`** and the visual system in **`D
 ## Docs map
 
 ```
+./ARCHITECTURE.md      topology, deploy flow, constraints, key decisions
 ./PRODUCT.md           strategic design context (register, principles, anti-references)
 ./DESIGN.md            visual system spec (tokens, typography, components, do's and don'ts)
 ```
