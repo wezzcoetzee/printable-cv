@@ -64,25 +64,12 @@ Strategic design context lives in **`PRODUCT.md`** and the visual system in **`D
   typography. No gradients, glassmorphism, eyebrow kickers, or CV-builder template look.
 - **Must stay printable.** The A4 print/PDF output is a first-class surface, not an
   afterthought. Any layout change must be checked in print: verify section order, page
-  breaks, hidden/shown elements, and grayscale readability. See `docs/DESIGN.md` →
-  "Print decisions" for the canonical rules.
+  breaks, hidden/shown elements, and grayscale readability.
 - **A11y target:** WCAG 2.1 AA (contrast, keyboard nav, reduced motion).
 
 ## Docs map
 
 ```
-./ARCHITECTURE.md      system design, data flow, directory map
 ./PRODUCT.md           strategic design context (register, principles, anti-references)
 ./DESIGN.md            visual system spec (tokens, typography, components, do's and don'ts)
-docs/
-  DESIGN.md            implementation notes, print decisions
-  FRONTEND.md          component catalogue, how to add sections
-  PLANS.md             potential future work
-  PRODUCT_SENSE.md     what this is and why
-  QUALITY_SCORE.md     definition of done
-  RELIABILITY.md       CI/CD pipeline, failure modes
-  SECURITY.md          attack surface (minimal)
-  design-docs/         core beliefs and design decisions
-  exec-plans/          tech debt tracker
-  product-specs/       product specs index
 ```

@@ -187,7 +187,7 @@ The only structural ornament on the page: a vertical rule tying multiple roles a
 - **Do** set headings in Inter, reading text in Source Serif, and detail in Geist Mono, per the Three-Voice Rule.
 - **Do** keep secondary text at Slate Note (#575e6b) or darker; it is 6.5:1 on Sheet.
 - **Do** use `tabular-nums` for every date.
-- **Do** check every layout change in print: section order, page breaks, and hidden/shown elements. See `docs/DESIGN.md` for the canonical print rules.
+- **Do** check every layout change in print: section order, page breaks, and hidden/shown elements.
 - **Do** carry warmth in the copy, not in the palette.
 
 ### Don't:
