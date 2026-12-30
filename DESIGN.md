@@ -47,7 +47,7 @@ spacing:
   md: "16px"
   lg: "32px"
   page-mobile: "16px"
-  page-print: "48px"
+  page-print: "14mm 16mm"
   page-desktop: "64px"
 components:
   button-icon-outline:
@@ -84,7 +84,7 @@ components:
 
 The page is a letter typeset by a careful engineer: a white sheet, one column, a confident sans for the things you scan (name, section, company, role), a book serif for the things you read (tagline, profile, outcomes), and a monospace for the detail (dates, stack, location). It is personal in voice and exact in setting. Nothing on the page exists to look designed; everything exists to be read, then printed, then handed to someone else.
 
-Density is moderate. A single `max-w-2xl` column (672px) holds everything, with 32px between sections on screen and 24px in print. Whitespace does the separating; borders appear only where a tile needs an edge. The system is flat, neutral and almost entirely achromatic, so the one green dot that marks a live project link reads as a signal rather than decoration. The page must work identically as an A4 sheet: print is a first-class surface, not a fallback.
+Density is moderate. A single `max-w-2xl` column (672px) holds everything, with 32px between sections on screen and 20px in print. Whitespace does the separating; borders appear only where a tile needs an edge. The system is flat, neutral and almost entirely achromatic, so the one green dot that marks a live project link reads as a signal rather than decoration. The page must work identically as an A4 sheet: print is a first-class surface, not a fallback.
 
 This system rejects, by name, the anti-references in PRODUCT.md: the **generic CV-builder template** (stock icon rows, skill-bar percentages, template-photo header), the **dense corporate resume** (cramped two-column walls, 9pt justified blocks), anything **over-designed or flashy** (gradients, glassmorphism, gradient text, decorative noise), the **trendy AI-landing look** (tracked-uppercase eyebrows, numbered section markers, hero-metric template), and the **dev-portfolio cliché** (terminal cosplay, fake code blocks, blinking cursors, contribution graphs, "Hello, World" heroes).
 
@@ -134,7 +134,7 @@ A cool, near-achromatic neutral palette with a single functional green.
 - **Headline** (700, 1.25rem / 20px, 1.4): section titles ("Profile", "Work Experience", "Education"). Plain words, no kickers, no numbers.
 - **Title** (600, 1rem / 16px, 1): company, school and tile titles. Role titles use the same weight at 15px.
 - **Body** (serif 400, 1rem / 16px, 1.625, Prose color): profile paragraphs. Bullets at 15px, the tagline at 18px. Print: profile 10pt, bullets 9.5pt, tagline 12pt. Column width caps it near 75ch.
-- **Label** (mono 400, 0.75rem / 12px, 1.33): company blurbs, dates, location, the stack line, badges, education degree. Badges use 600. Dates always use `tabular-nums`.
+- **Label** (mono 400, 0.75rem / 12px, 1.33): company blurbs, dates, location, the stack line, badges, and the education degree (at 14px). Badges use 600. Dates always use `tabular-nums`.
 
 ### Named Rules
 **The Three-Voice Rule.** Sans is for what you scan, serif is for what you read, mono is for detail. Never set a heading in serif, a bullet in mono, or a date in serif.
@@ -183,7 +183,7 @@ The only structural ornament on the page: a vertical rule tying multiple roles a
 ## 6. Do's and Don'ts
 
 ### Do:
-- **Do** keep everything in one centered column at 672px max, with 32px between sections (24px in print).
+- **Do** keep everything in one centered column at 672px max, with 32px between sections (20px in print).
 - **Do** set headings in Inter, reading text in Source Serif, and detail in Geist Mono, per the Three-Voice Rule.
 - **Do** keep secondary text at Slate Note (#575e6b) or darker; it is 6.5:1 on Sheet.
 - **Do** use `tabular-nums` for every date.

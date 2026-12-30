@@ -11,7 +11,7 @@ No backend, no database, no auth, no API routes. One page.
 
 | Layer | Choice |
 |-------|--------|
-| Framework | Next.js 14 (App Router, `output: "export"`) |
+| Framework | Next.js 16 (App Router, `output: "export"`) |
 | Styling | Tailwind CSS + ShadCN/Radix |
 | Package manager | Bun |
 | Hosting | Cloudflare Pages (via wrangler) |
@@ -20,7 +20,8 @@ No backend, no database, no auth, no API routes. One page.
 ## Key constraint
 
 **All CV content lives in `src/data/resume-data.tsx`.** Every other file is layout/rendering.
-To update the CV, edit only that file.
+To update the CV, edit that file. Some facts also have hand-written copies elsewhere; see
+[ARCHITECTURE.md](ARCHITECTURE.md#boundaries-and-constraints).
 
 ## Dev commands
 
@@ -43,7 +44,7 @@ Do not hand-edit files under `src/components/ui/` — they are managed by the Sh
 
 - TypeScript strict — no `any`, no `@ts-ignore`
 - No unit tests (purely presentational; build is the integration test)
-- Print layout via Tailwind `print:` utilities — no separate print stylesheet
+- Print layout via Tailwind `print:` utilities — no separate print stylesheet (the `@page` and page-break rules are in `src/app/globals.css`)
 - Comments only where logic is non-obvious
 
 ## Deployment
